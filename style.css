@@ -1,0 +1,59 @@
+body {
+  background-color:lightblue;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+
+h1 {
+  margin-top: 40px;
+  font-size: 28px;
+}
+
+
+#time {
+  margin: 20px 0;
+  font-size: 18px;
+  font-weight: bold;
+  color: #444;
+}
+
+
+#ques {
+  font-size: 20px;
+  margin: 20px auto;
+  max-width: 600px;
+  line-height: 1.4;
+}
+
+
+
+label {
+  font-size: 16px;
+ 
+}
+
+
+
+#btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+#btn:disabled {
+  background-color: #ccc;
+  
+}
+
+
+
+
+
